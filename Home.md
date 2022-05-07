@@ -9,7 +9,7 @@ conhecimentos adquiridos na aula de **Simulação e teste de software**.
 As páginas são encontradas em:
 
   * [Requisitos](https://github.com/sociedade-do-pastel/Sistema-de-Judocas-Ormond-Bellini/wiki/Especificacao-de-requisitos)
-  * [Casos-de-uso](https://github.com/sociedade-do-pastel/Sistema-de-Judocas-Ormond-Bellini/wiki/Casos-de-Uso)
+  * [Especificação de requisitos](https://github.com/sociedade-do-pastel/Sistema-de-Judocas-Ormond-Bellini/wiki/Especificacao-de-requisitos)
   * [Diagrama-de-dominio](https://github.com/sociedade-do-pastel/Sistema-de-Judocas-Ormond-Bellini/wiki/Diagrama-de-dominio)
 
 
