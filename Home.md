@@ -10,7 +10,11 @@ As páginas são encontradas em:
 
   * [Requisitos](https://github.com/sociedade-do-pastel/Sistema-de-Judocas-Ormond-Bellini/wiki/Especificacao-de-requisitos)
   * [Especificação de requisitos](https://github.com/sociedade-do-pastel/Sistema-de-Judocas-Ormond-Bellini/wiki/Especificacao-de-requisitos)
-  * [Diagrama-de-dominio](https://github.com/sociedade-do-pastel/Sistema-de-Judocas-Ormond-Bellini/wiki/Diagrama-de-dominio)
+  * [Diagrama de dominio](https://github.com/sociedade-do-pastel/Sistema-de-Judocas-Ormond-Bellini/wiki/Diagrama-de-dominio)
+
+## Documentação dos testes realizados
+
+* [Testes de Caixa Preta](https://github.com/sociedade-do-pastel/Sistema-de-Judocas-Ormond-Bellini/wiki/Testes-de-caixa-preta)
 
 
 
