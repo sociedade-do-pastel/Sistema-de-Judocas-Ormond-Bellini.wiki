@@ -100,23 +100,12 @@ uso** a seguir:
 |                               | Atualização de aluno;                                                   |
 | **Fluxo de Eventos**          | 1. O Secretário seleciona a opção “Atualizar Aluno” no sistema;         |
 |                               | 2. O Sistema exibe a tela de atualização de alunos;                     |
-|                               | 3. O Secretário fornece ao sistema o número de registro do Aluno a ser  |
-|                               | atualizado;                                                             |
+|                               | 3. O Secretário busca no sistema o aluno a ser atualizado               |
 |                               | 4. O Sistema exibe os dados do Aluno a ser atualizado;                  |
 |                               | 5. O Secretário fornece os novos dados do Aluno;                        |
 |                               | 6. O Secretário seleciona a opção “Atualizar Dados”                     |
 |                               | 7. O Sistema confirma a atualização dos dados do Aluno;                 |
-| **Fluxo Alternativo**         | **3.a. O Secretário não sabe o número de registro do Aluno**            |
-|                               | 3.a.1 O Secretário seleciona a opção “Procurar Aluno”;                  |
-|                               | 3.a.2 O Sistema mostra a tela de busca de alunos;                       |
-|                               | 3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o  |
-|                               | aluno;                                                                  |
-|                               | 3.a.4 O Secretário seleciona a opção “Buscar”;                          |
-|                               | 3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema      |
-|                               | retorna uma lista de possíveis alunos que o Secretário estava           |
-|                               | procurando.                                                             |
-|                               | 3.a.6 O Secretário seleciona o Aluno que está procurando                |
-|                               | **6.a Dados inválidos foram fornecidos**                                |
+| **Fluxo Alternativo**         | **6.a Dados inválidos foram fornecidos**                                |
 |                               | 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita |
 |                               | que os mesmos sejam corrigido;                                          |
 |                               | 6.a.2 Retorna para o passo 3.                                           |
@@ -138,29 +127,26 @@ uso** a seguir:
 | **Prioridade**                | Alta                                                                    |
 | **Risco**                     | Baixo                                                                   |
 | **Pré-condições/Suposições**  | 1. O secretário está com o sistema iniciado na tela principal;          |
-|                               | 2. O Professor foi autorizado pela Federação para ministar aulas de     |
+|                               | 2. O Professor foi autorizado pela Federação para ministrar aulas de    |
 |                               | judô.                                                                   |
 | **Trigger**                   | O Professor solicita ao secretário sua filiação;                        |
 | **Fluxo de Eventos**          | 1. O Professor solicita seu cadastro;                                   |
 |                               | 2. O Secretário seleciona a opção “Cadastrar Professor” no sistema;     |
 |                               | 3. O Sistema exibe a tela de cadastro de professores;                   |
-|                               | 4. Se o Professor já tem registro no Sistema como Aluno                 |
-|                               | 4.1 O Secretário seleciona a opção “Buscar Filiado”;                    |
-|                               | 4.2 O Sistema mostra a tela de busca de filiados;                       |
-|                               | 4.3 O Secretário informa os dados que sabe sobre o Professor;           |
-|                               | 4.4 O Secretário seleciona a opção “Buscar”;                            |
-|                               | 4.5 O Sistema mostra uma lista de possíveis Professores;                |
-|                               | 4.6 O Secretário seleciona o professor que está procurando.             |
-|                               | 5. Senão                                                                |
-|                               | 5.1 O Secretário insere os dados do Professor ao Sistema;               |
+|                               | 4. O Secretario seleciona que Professor não tem cadastro como aluno     |
+|                               | 5. O Secretário insere os dados do Professor ao Sistema;                |
 |                               | 6. O Secretário insere as Entidades em que o professor ministra aulas;  |
 |                               | 7. O Secretário seleciona a opção “Confirmar Cadastro”;                 |
 |                               | 8. O Sistema confirma o cadastro do Professor e informa o número de     |
 |                               | filiado do mesmo;                                                       |
-| **Fluxo Alternativo**         | **4.4.a O Sistema não encontra nenhum Professor**                       |
-|                               | 4.4.a.1 O Sistema informa que não encontrou nenhum resultado para       |
-|                               | aquela busca;                                                           |
-|                               | 4.4.a.1 Retorna para o passo 4.2.                                       |
+| **Fluxo Alternativo**         | **4.a O Professor já tem registro no Sistema como Aluno**               |
+|                               | 4.a.1 O Secretário seleciona a opção “Buscar Filiado”;                  |
+|                               | 4.a.2 O Sistema mostra a tela de busca de filiados;                     |
+|                               | 4.a.3 O Secretário informa os dados que sabe sobre o Professor;         |
+|                               | 4.a.4 O Secretário seleciona a opção “Buscar”;                          |
+|                               | 4.a.5 O Sistema mostra uma lista de possíveis Professores;              |
+|                               | 4.a.6 O Secretário seleciona o professor que está procurando.           |
+|                               | 4.a.7 Retorna para o passo 5.                                           |
 |                               | **7.a Dados inválidos foram fornecidos**                                |
 |                               | 7.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita |
 |                               | que os mesmos sejam corrigidos;                                         |
@@ -220,23 +206,12 @@ uso** a seguir:
 |                               | pelo mesmo.                                                             |
 | **Fluxo de Eventos**          | 1. O Secretário seleciona a opção “Atualizar Professor” no sistema;     |
 |                               | 2. O Sistema exibe a tela de atualização de professores;                |
-|                               | 3. O Secretário fornece ao sistema o número de registro do Professor a  |
-|                               | ser atualizado;                                                         |
+|                               | 3. O Secretário busca no sistema o  Professor a ser atualizado          |
 |                               | 4. O Sistema exibe os dados do Professor a ser atualizado;              |
 |                               | 5. O Secretário fornece os novos dados do Professor;                    |
 |                               | 6. O Secretário seleciona a opção “Atualizar Dados”                     |
 |                               | 7. O Sistema confirma a atualização dos dados do Professor;             |
-| **Fluxo Alternativo**         | **3.a. O Secretário não sabe o número de registro do Professor**        |
-|                               | 3.a.1 O Secretário seleciona a opção “Procurar Professor”               |
-|                               | 3.a.2 O Sistema mostra a tela de busca de professores;                  |
-|                               | 3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o  |
-|                               | professor;                                                              |
-|                               | 3.a.4 O Secretário seleciona a opção “Buscar”;                          |
-|                               | 3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema      |
-|                               | retorna uma lista de possíveis professores que o Secretário estava      |
-|                               | procurando;                                                             |
-|                               | 3.a.6 O Secretário seleciona o Professor que está procurando.           |
-|                               | **6.a Dados inválidos foram fornecidos**                                |
+| **Fluxo Alternativo**         | **6.a Dados inválidos foram fornecidos**                                |
 |                               | 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita |
 |                               | que os mesmos sejam corrigidos;                                         |
 |                               | 6.a.2 Retorna para o passo 3.                                           |
@@ -319,23 +294,12 @@ uso** a seguir:
 | **Trigger**                   | Mudanças nos dados da Entidade são notificados ao Secretário.           |
 | **Fluxo de Eventos**          | 1. O Secretário seleciona a opção “Atualizar Entidade” no sistema;      |
 |                               | 2. O Sistema exibe a tela de atualização de entidades;                  |
-|                               | 3. O Secretário fornece ao sistema o número de registro da Entidade a   |
-|                               | ser atualizada;                                                         |
+|                               | 3. O Secretário busca no sistema a Entidade a ser atualizada            |
 |                               | 4. O Sistema exibe os dados da Entidade a ser atualizada;               |
 |                               | 5. O Secretário fornece os novos dados da Entidade;                     |
 |                               | 6. O Secretário seleciona a opção “Atualizar Dados”                     |
 |                               | 7. O Sistema confirma a atualização dos dados da Entidade;              |
-| **Fluxo Alternativo**         | **3.a. O Secretário não sabe o número de registro da Entidade**         |
-|                               | 3.a.1 O Secretário seleciona a opção “Procurar Entidade”                |
-|                               | 3.a.2 O Sistema mostra a tela de busca de entidades;                    |
-|                               | 3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre a  |
-|                               | entidade;                                                               |
-|                               | 3.a.4 O Secretário seleciona a opção “Buscar”;                          |
-|                               | 3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema      |
-|                               | retorna uma lista de possíveis entidades que o Secretário estava        |
-|                               | procurando;                                                             |
-|                               | 3.a.6 O Secretário seleciona a Entidade que está procurando.            |
-|                               | **6.a Dados inválidos foram fornecidos**                                |
+| **Fluxo Alternativo**         | **6.a Dados inválidos foram fornecidos**                                |
 |                               | 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita |
 |                               | que os mesmos sejam corrigidos;                                         |
 |                               | 6.a.2 Retorna para o passo 3.                                           |
