@@ -47,6 +47,7 @@ uso** a seguir:
 |                               | sejam fornecidos;                                |
 |                               | 6.b.2 Retorna para o passos 3;                   |
 | **Pós-condições**             | 1. O Sistema emitir carteira de filiado          |
+|                               | 2. O Sistema retorna para tela inicial           |
 | **Requisitos não-funcionais** | **E1-1. Usabilidade**                            |
 | **relacionados**              | **E1-2. Confiabilidade**                         |
 
@@ -113,7 +114,7 @@ uso** a seguir:
 |                               | 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e   |
 |                               | solicita que os mesmos sejam fornecidos;                                |
 |                               | 6.b.2 Retorna para o passo 3.                                           |
-| **Pós-condições**             |                                                                         |
+| **Pós-condições**             | 1. O Sistema retorna para tela inicial                                  |
 | **Requisitos não-funcionais** | **E1-1. Usabilidade**                                                   |
 | **relacionados**              | **E1-2. Confiabilidade**                                                |
 
@@ -155,7 +156,7 @@ uso** a seguir:
 |                               | 7.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e   |
 |                               | solicita que os mesmos sejam fornecidos;                                |
 |                               | 7.b.2 Retorna para o passo 3.                                           |
-| **Pós-condições**             |                                                                         |
+| **Pós-condições**             | 1. O Sistema retorna para tela inicial                                  |
 | **Requisitos não-funcionais** | **E1-1. Usabilidade**                                                   |
 | **relacionados**              | **E1-2. Confiabilidade**                                                |
 
@@ -219,7 +220,7 @@ uso** a seguir:
 |                               | 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e   |
 |                               | solicita que os mesmos sejam fornecidos;                                |
 |                               | 6.b.2 Retorna para o passo 3.                                           |
-| **Pós-condições**             |                                                                         |
+| **Pós-condições**             | 1. O Sistema retorna para tela inicial                                  |
 | **Requisitos não-funcionais** | **E1-1. Usabilidade**                                                   |
 | **relacionados**              | **E1-2. Confiabilidade**                                                |
 
@@ -248,7 +249,7 @@ uso** a seguir:
 |                               | 5.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e   |
 |                               | solicita que os mesmos sejam fornecidos;                                |
 |                               | 5.b.2 Retorna para o passo 3.                                           |
-| **Pós-condições**             |                                                                         |
+| **Pós-condições**             | 1. O Sistema retorna para tela inicial                                  |
 | **Requisitos não-funcionais** | **E1-1. Usabilidade**                                                   |
 | **relacionados**              | **E1-2. Confiabilidade**                                                |
 
@@ -307,6 +308,6 @@ uso** a seguir:
 |                               | 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e   |
 |                               | solicita que os mesmos sejam fornecidos;                                |
 |                               | 6.b.2 Retorna para o passo 3.                                           |
-| **Pós-condições**             |                                                                         |
+| **Pós-condições**             | 1. O Sistema retorna para tela inicial                                  |
 | **Requisitos não-funcionais** | **E1-1. Usabilidade**                                                   |
 | **relacionados**              | **E1-2. Integridade de Dados**                                          |
