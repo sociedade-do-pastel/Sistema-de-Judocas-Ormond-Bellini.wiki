@@ -26,6 +26,83 @@ a execução destes.
 | Informa número filiado               | S | N | N |
 | Dados inválidos, preencher novamente | N | S | N |
 | Dados obrigatórios não fornecidos    | N | N | S |
+
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhum aluno cadastrado
+3. Clique em Novo Aluno;
+4. Preencha com os seguintes dados obrigatórios:
+   - **Nome**: Fulano da Silva
+   - **Registro CBJ**: 707070
+   - **CPF**: 12345678910
+   - **E-mail**: fulano@aaaa.com
+   - **Data de nascimento**: 11 de jan de 1995
+   - **RG**: 492575680
+   - **Órgão Expedidor**: SSP-SP
+   - **Fone 1**: 1134129991
+   - **Rua**: Algum lugar
+   - **Número**: 20
+   - **Bairro**: Jardim sem flor
+   - **Cida...**: Alagoinha
+   - **Estado**: São Paulo
+   - **CEP**: 04225330
+5. Clicar na aba Faixas
+6. Preencher com os seguintes dados:
+   - **Cor**: Cinza
+   - **Data de Entre...**: 15 de fev de 2018
+7. Clicar em Adicionar, dentro da caixa de Faixas
+8. Clicar na aba observações
+   - **Digitar**: filho do dono 
+9. Clicar em Cadastrar
+10. Verificar:
+    - Mensagem "Aluno Cadastrado com Sucesso" foi exibida
+	- Número de filiado foi informado
+    - Aba de cadastro foi fechada
+    - Aluno foi cadastrado no sistema
+   
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhum aluno cadastrado
+3. Clique em Novo Aluno;
+4. Preencha com os seguintes dados obrigatórios:
+   - **Nome**: Jorge Junior 
+   - **Registro CBJ**: abcdef
+   - **CPF**: abcdef
+   - **E-mail**: 12345
+   - **Data de nascimento**: abcdef
+   - **RG**: abcdef
+   - **Órgão Expedidor**: SSP-SP
+   - **Fone 1**: abcdef
+   - **Rua**: Algum lugar
+   - **Número**: abcdef
+   - **Bairro**: Jardim sem flor
+   - **Cida...**: Alagoinha
+   - **Estado**: São Paulo
+   - **CEP**: abcdef
+5. Clicar na aba Faixas
+6. Preencher com os seguintes dados:
+   - **Cor**: Cinza
+   - **Data de Entre...**: 30 de fev de 2018
+7. Clicar em Adicionar, dentro da caixa de Faixas
+8. Clicar em Cadastrar
+9. Verificar:
+   - Mensagem "Dados invpalidos" foi exibida
+   - Aluno não foi cadastrado no sistema
+
+
+#### Cenário 3
+	
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhum aluno cadastrado
+3. Clique em Novo Aluno;
+4. Clicar em Cadastrar
+5. Verificar:
+   - Mensagem "Dados obrigatórios não fornecidos" foi exibida
+   - Aluno não foi cadastrado no sistema	
 	
 ## E2 - Buscar Aluno
 ### Tabela de cenário
@@ -92,6 +169,95 @@ a execução destes.
 | Exibe tela buscar filiado            | N | S | N | N |
 | Dados inválidos, preencher novamente | N | N | S | N |
 | Dados obrigatórios não fornecidos    | N | N | N | S |
+
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhum professor cadastrado;
+3. Clique em Novo Professor;
+4. Clicar em Não na tela de confirmação;
+5. Preencha com os seguintes dados obrigatórios:
+   - **Nome**: Pro Fessor
+   - **Registro CBJ**: 126578
+   - **CPF**: 12345678911
+   - **E-mail**: fessor@bbbb.com
+   - **Data de nascimento**: 22 de dez de 1985
+   - **RG**: 492595689
+   - **Órgão Expedidor**: SSP-SP
+   - **Fone 1**: 1174179991
+   - **Rua**: Dos Professores
+   - **Número**: 22
+   - **Bairro**: Praça praça
+   - **Cida...**: Botucatu
+   - **Estado**: São Paulo
+   - **CEP**: 04325230
+6. Clicar na aba Faixas;
+7. Preencher com os seguintes dados:
+   - **Cor**: Preta 2º Don
+   - **Data de Entre...**: 26 de out de 2015
+8. Clicar em Adicionar, dentro da caixa de Faixas;
+9. Clicar na aba observações;
+   - **Digitar**: desvia dinheiro
+10. Clicar em Cadastrar;
+11. Verificar:
+    - Mensagem "Professor Cadastrado com Sucesso" foi exibida
+	- Número de filiado foi informado
+    - Aba de cadastro foi fechada
+    - Professor foi cadastrado no sistema
+   
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhum professor cadastrado;
+3. Assegurar que haja o aluno Fulado da Silva cadastrado;
+4. Clique em Novo Professor;
+5. Clicar em Sim na tela de confirmação;
+6. Digitar "Fulano da Silva" em nome;
+7. Verificar se aluno foi encontrado.
+
+   
+#### Cenário 3
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhum professor cadastrado;
+3. Clique em Novo Professor;
+4. Clicar em Não na tela de confirmação;
+5. Preencha com os seguintes dados obrigatórios:
+   - **Nome**: Pro Fessor
+   - **Registro CBJ**: abcdf
+   - **CPF**: abcdf
+   - **E-mail**: 1111
+   - **Data de nascimento**: abcdf
+   - **RG**: abcdf
+   - **Órgão Expedidor**: SSP-SP
+   - **Fone 1**: 1174179991
+   - **Rua**: Dos Professores
+   - **Número**: 22
+   - **Bairro**: Praça praça
+   - **Cida...**: Botucatu
+   - **Estado**: São Paulo
+   - **CEP**: 04325230
+6. Clicar na aba Faixas;
+7. Preencher com os seguintes dados:
+   - **Cor**: Preta 2º Don
+   - **Data de Entre...**: 26 de out de 2015
+8. Clicar em Adicionar, dentro da caixa de Faixas;
+9. Clicar em Cadastrar;
+10. Verificar:
+    - Mensagem "Dados invpalidos" foi exibida
+    - Professor não foi cadastrado no sistema
+
+#### Cenário 4
+	
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhum professor cadastrado
+3. Clique em Novo Professor;
+4. Clicar em Cadastrar
+5. Verificar:
+   - Mensagem "Dados obrigatórios não fornecidos" foi exibida
+   - Professor não foi cadastrado no sistema	
 
 ## E5 - Buscar Professor
 ### Tabela de cenário
