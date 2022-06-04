@@ -93,20 +93,11 @@ a execução destes.
 8. Preencher com os seguintes dados:
    - **Cor**: Cinza
    - **Data de Entre...**: 30 de fev de 2018
-<<<<<<< HEAD
 9. Clicar em Adicionar, dentro da caixa de Faixas
 10. Clicar em Cadastrar
 11. Verificar:
-    - Mensagem "Dados invpalidos" foi exibida
+    - Mensagem "Dados inválidos" foi exibida
     - Aluno não foi cadastrado no sistema
-=======
-7. Clicar em Adicionar, dentro da caixa de Faixas
-8. Clicar em Cadastrar
-9. Verificar:
-   - Mensagem "Dados inválidos" foi exibida
-   - Aluno não foi cadastrado no sistema
->>>>>>> origin/master
-
 
 #### Cenário 3
 	
