@@ -32,9 +32,11 @@ a execução destes.
 #### Cenário 1
 
 1. Assegure que se encontre na tela inicial;
-2. Assegurar que não haja nenhum aluno cadastrado
-3. Clique em Novo Aluno;
-4. Preencha com os seguintes dados obrigatórios:
+2. Assegure que não haja nenhum aluno cadastrado;
+3. Assegure que haja o Professor "Pro Fessor" cadastrado;
+4. Assegure que haja a Entidade "Dojô do Jô" cadastrada;
+5. Clique em Novo Aluno;
+6. Preencha com os seguintes dados obrigatórios:
    - **Nome**: Fulano da Silva
    - **Registro CBJ**: 707070
    - **CPF**: 12345678910
@@ -49,15 +51,17 @@ a execução destes.
    - **Cida...**: Alagoinha
    - **Estado**: São Paulo
    - **CEP**: 04225330
-5. Clicar na aba Faixas
-6. Preencher com os seguintes dados:
+7. Clicar na aba Faixas
+8. Preencher com os seguintes dados:
    - **Cor**: Cinza
    - **Data de Entre...**: 15 de fev de 2018
-7. Clicar em Adicionar, dentro da caixa de Faixas
-8. Clicar na aba observações
-   - **Digitar**: filho do dono 
-9. Clicar em Cadastrar
-10. Verificar:
+9. Clicar em Adicionar, dentro da caixa de Faixas
+10. Clicar na aba observações
+   - **Digitar**: filho do dono.
+11. Selecionar Professor "Pro Fessor";
+12. Selecionar Entidade "Dojô do Jô";
+13. Clicar em Cadastrar
+14. Verificar:
     - Mensagem "Aluno Cadastrado com Sucesso" foi exibida
 	- Número de filiado foi informado
     - Aba de cadastro foi fechada
@@ -66,9 +70,11 @@ a execução destes.
 #### Cenário 2
 
 1. Assegure que se encontre na tela inicial;
-2. Assegurar que não haja nenhum aluno cadastrado
-3. Clique em Novo Aluno;
-4. Preencha com os seguintes dados obrigatórios:
+2. Assegure que não haja nenhum aluno cadastrado;
+3. Assegure que haja o Professor "Pro Fessor" cadastrado;
+4. Assegure que haja a Entidade "Dojô do Jô" cadastrada;
+5. Clique em Novo Aluno;
+6. Preencha com os seguintes dados obrigatórios:
    - **Nome**: Jorge Junior 
    - **Registro CBJ**: abcdef
    - **CPF**: abcdef
@@ -83,24 +89,26 @@ a execução destes.
    - **Cida...**: Alagoinha
    - **Estado**: São Paulo
    - **CEP**: abcdef
-5. Clicar na aba Faixas
-6. Preencher com os seguintes dados:
+7. Clicar na aba Faixas
+8. Preencher com os seguintes dados:
    - **Cor**: Cinza
    - **Data de Entre...**: 30 de fev de 2018
-7. Clicar em Adicionar, dentro da caixa de Faixas
-8. Clicar em Cadastrar
-9. Verificar:
-   - Mensagem "Dados invpalidos" foi exibida
-   - Aluno não foi cadastrado no sistema
+9. Clicar em Adicionar, dentro da caixa de Faixas
+10. Clicar em Cadastrar
+11. Verificar:
+    - Mensagem "Dados invpalidos" foi exibida
+    - Aluno não foi cadastrado no sistema
 
 
 #### Cenário 3
 	
 1. Assegure que se encontre na tela inicial;
-2. Assegurar que não haja nenhum aluno cadastrado
-3. Clique em Novo Aluno;
-4. Clicar em Cadastrar
-5. Verificar:
+2. Assegure que não haja nenhum aluno cadastrado;
+3. Assegure que haja o Professor "Pro Fessor" cadastrado;
+4. Assegure que haja a Entidade "Dojô do Jô" cadastrada;
+5. Clique em Novo Aluno;
+6. Clicar em Cadastrar
+7. Verificar:
    - Mensagem "Dados obrigatórios não fornecidos" foi exibida
    - Aluno não foi cadastrado no sistema	
 	
@@ -151,18 +159,61 @@ a execução destes.
 
 ### Tabela de decisão
 
-| Condição                             | 1 | 2 | 3 | 4 |
-|--------------------------------------|---|---|---|---|
-| Número de registro conhecido         | S | N | S | S |
-| Novos dados válidos                  | S | - | N | S |
-| Dados obrigatórios preenchidos       | S | - | S | N |
-| **Ações**                            |   |   |   |   |
-| Exibe dados a serem atualizados      | S | N | S | S |
-| Confirmação de atualização           | S | N | N | N |
-| Exibe tela procurar aluno            | N | S | N | N |
-| Dados inválidos, preencher novamente | N | N | S | N |
-| Dados obrigatórios não fornecidos    | N | N | N | S |
-	
+| Condição                             | 1 | 2 | 3 |
+|--------------------------------------|---|---|---|
+| Novos dados válidos                  | S | N | S |
+| Dados obrigatórios preenchidos       | S | S | N |
+| **Ações**                            |   |   |   |
+| Confirmação de atualização           | S | N | N |
+| Dados inválidos, preencher novamente | N | S | N |
+| Dados obrigatórios não fornecidos    | N | N | S |
+
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja o aluno "Fulano da Silva" cadastrado com registro 707070 e todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Aluno;
+4. Preencher Registro FPIJ com 707070;
+5. Selecionar "Fulano da Silva";
+6. Clicar na aba Faixas:
+   - Selecionar Cor: Azul;
+   - Preencher Data de Entreg...: 31 de mai de 2022;
+   - Clicar em adicionar.
+7. Clicar em atualizar;
+8. Verificar se a tela de confirmação de atualização foi exibida;
+9. Verificar se os dados foram atualizados.
+
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja o aluno "Fulano da Silva" cadastrado com registro 707070 e todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Aluno;
+4. Preencher Registro FPIJ com 707070;
+5. Selecionar "Fulano da Silva";
+6. Alterar campos:
+   - CPF para: abcd;
+   - RG: abcd;
+   - Data de Nascimen... para: abcd.
+7. Clicar em atualizar;
+8. Verificar se aviso de "dados inválidos" foi exibido;
+9. Verificar se os dados não foram atualizados.
+
+#### Cenário 3
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja o aluno "Fulano da Silva" cadastrado com registro 707070 e todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Aluno;
+4. Preencher Registro FPIJ com 707070;
+5. Selecionar "Fulano da Silva";
+6. Excluir campos:
+   - CPF;
+   - RG.
+7. Clicar em atualizar;
+8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
+9. Verificar se os dados não foram atualizados.
+
 ## E4 - Adicionar Professor
 ### Tabela de cenário
 
@@ -193,10 +244,11 @@ a execução destes.
 #### Cenário 1
 
 1. Assegure que se encontre na tela inicial;
-2. Assegurar que não haja nenhum professor cadastrado;
-3. Clique em Novo Professor;
-4. Clicar em Não na tela de confirmação;
-5. Preencha com os seguintes dados obrigatórios:
+2. Assegure que não haja nenhum professor cadastrado;
+3. Assegure que haja a Entidade "Dojô do Jô" cadastrada;
+4. Clique em Novo Professor;
+5. Clicar em Não na tela de confirmação;
+6. Preencha com os seguintes dados obrigatórios:
    - **Nome**: Pro Fessor
    - **Registro CBJ**: 126578
    - **CPF**: 12345678911
@@ -211,15 +263,17 @@ a execução destes.
    - **Cida...**: Botucatu
    - **Estado**: São Paulo
    - **CEP**: 04325230
-6. Clicar na aba Faixas;
-7. Preencher com os seguintes dados:
+7. Clicar na aba Faixas;
+8. Preencher com os seguintes dados:
    - **Cor**: Preta 2º Don
    - **Data de Entre...**: 26 de out de 2015
-8. Clicar em Adicionar, dentro da caixa de Faixas;
-9. Clicar na aba observações;
-   - **Digitar**: desvia dinheiro
-10. Clicar em Cadastrar;
-11. Verificar:
+9. Clicar em Adicionar, dentro da caixa de Faixas;
+10. Clicar na aba observações;
+    - **Digitar**: desvia dinheiro
+11. Selecionar Entidade "Dojô do Jô";
+12. Clicar em Adicionar Entidade;
+13. Clicar em Cadastrar;
+14. Verificar:
     - Mensagem "Professor Cadastrado com Sucesso" foi exibida
 	- Número de filiado foi informado
     - Aba de cadastro foi fechada
@@ -228,21 +282,23 @@ a execução destes.
 #### Cenário 2
 
 1. Assegure que se encontre na tela inicial;
-2. Assegurar que não haja nenhum professor cadastrado;
-3. Assegurar que haja o aluno Fulado da Silva cadastrado;
-4. Clique em Novo Professor;
-5. Clicar em Sim na tela de confirmação;
-6. Digitar "Fulano da Silva" em nome;
-7. Verificar se aluno foi encontrado.
+2. Assegure que não haja nenhum professor cadastrado;
+3. Assegure que haja a Entidade "Dojô do Jô" cadastrada;
+4. Assegurar que haja o aluno Fulado da Silva cadastrado;
+5. Clique em Novo Professor;
+6. Clicar em Sim na tela de confirmação;
+7. Digitar "Fulano da Silva" em nome;
+8. Verificar se aluno foi encontrado.
 
    
 #### Cenário 3
 
 1. Assegure que se encontre na tela inicial;
-2. Assegurar que não haja nenhum professor cadastrado;
-3. Clique em Novo Professor;
-4. Clicar em Não na tela de confirmação;
-5. Preencha com os seguintes dados obrigatórios:
+2. Assegure que não haja nenhum professor cadastrado;
+3. Assegure que haja a Entidade "Dojô do Jô" cadastrada;
+4. Clique em Novo Professor;
+5. Clicar em Não na tela de confirmação;
+6. Preencha com os seguintes dados obrigatórios:
    - **Nome**: Pro Fessor
    - **Registro CBJ**: abcdf
    - **CPF**: abcdf
@@ -257,23 +313,26 @@ a execução destes.
    - **Cida...**: Botucatu
    - **Estado**: São Paulo
    - **CEP**: 04325230
-6. Clicar na aba Faixas;
-7. Preencher com os seguintes dados:
+7. Clicar na aba Faixas;
+8. Preencher com os seguintes dados:
    - **Cor**: Preta 2º Don
    - **Data de Entre...**: 26 de out de 2015
-8. Clicar em Adicionar, dentro da caixa de Faixas;
-9. Clicar em Cadastrar;
-10. Verificar:
+9. Clicar em Adicionar, dentro da caixa de Faixas;
+10. Selecionar Entidade "Dojô do Jô";
+11. Clicar em Adicionar Entidade;
+12. Clicar em Cadastrar;
+13. Verificar:
     - Mensagem "Dados invpalidos" foi exibida
     - Professor não foi cadastrado no sistema
 
 #### Cenário 4
 	
 1. Assegure que se encontre na tela inicial;
-2. Assegurar que não haja nenhum professor cadastrado
-3. Clique em Novo Professor;
-4. Clicar em Cadastrar
-5. Verificar:
+2. Assegure que não haja nenhum professor cadastrado;
+3. Assegure que haja a Entidade "Dojô do Jô" cadastrada;
+4. Clique em Novo Professor;
+5. Clicar em Cadastrar
+6. Verificar:
    - Mensagem "Dados obrigatórios não fornecidos" foi exibida
    - Professor não foi cadastrado no sistema	
 
@@ -324,17 +383,60 @@ a execução destes.
 
 ### Tabela de decisão 
 
-| Condição                             | 1 | 2 | 3 | 4 |
-|--------------------------------------|---|---|---|---|
-| Número do registro conhecido         | S | N | S | S |
-| Novos dados válidos                  | S | - | N | S |
-| Dados obrigatórios preenchidos       | S | - | S | N |
-| **Ações**                            |   |   |   |   |
-| Exibe dados a serem atualizados      | S | N | S | S |
-| Confirmação de atualização           | S | N | N | S |
-| Exibe tela procurar professor        | N | S | N | N |
-| Dados inválidos, preencher novamente | N | N | S | N |
-| Dados obrigatórios não fornecidos    | N | N | N | S |
+| Condição                             | 1 | 2 | 3 |
+|--------------------------------------|---|---|---|
+| Novos dados válidos                  | S | N | S |
+| Dados obrigatórios preenchidos       | S | S | N |
+| **Ações**                            |   |   |   |
+| Confirmação de atualização           | S | N | S |
+| Dados inválidos, preencher novamente | N | S | N |
+| Dados obrigatórios não fornecidos    | N | N | S |
+
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja o professor "Pro Fessor" cadastrado com registro 126578 e todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Professor;
+4. Preencher Registro FPIJ com 126578;
+5. Selecionar "Pro Fessor";
+6. Clicar na aba Faixas:
+   - Selecionar Cor: Coral 6º Dan;
+   - Preencher Data de Entreg...: 31 de mai de 2022;
+   - Clicar em adicionar.
+7. Clicar em atualizar;
+8. Verificar se a tela de confirmação de atualização foi exibida;
+9. Verificar se os dados foram atualizados.
+
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja o professor "Pro Fessor" cadastrado com registro 126578 e todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Professor;
+4. Preencher Registro FPIJ com 126578;
+5. Selecionar "Pro Fessor";
+6. Alterar campos:
+   - CPF para: abcd;
+   - RG: abcd;
+   - Data de Nascimen... para: abcd.
+7. Clicar em atualizar;
+8. Verificar se aviso de "dados inválidos" foi exibido;
+9. Verificar se os dados não foram atualizados.
+
+#### Cenário 3
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja o professor "Pro Fessor" cadastrado com registro 126578 e todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Professor;
+4. Preencher Registro FPIJ com 126578;
+5. Selecionar "Pro Fessor";
+6. Excluir campos:
+   - CPF;
+   - RG.
+7. Clicar em atualizar;
+8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
+9. Verificar se os dados não foram atualizados.
 
 ## E7 - Adicionar Entidade
 ### Tabela de cenário
@@ -457,16 +559,54 @@ a execução destes.
 
 ### Tabela de decisão
 
-| Condição                             | 1 | 2 | 3 | 4 |
-|--------------------------------------|---|---|---|---|
-| Número de registro conhecido         | S | N | S | S |
-| Novos dados válidos                  | S | - | N | S |
-| Dados obrigatórios preenchidos       | S | - | S | N |
-| **Ações**                            |   |   |   |   |
-| Exibe dados a serem atualizados      | S | N | S | S |
-| Confirmação de atualização           | S | N | N | N |
-| Exibe tela procurar entidade         | N | S | N | N |
-| Dados inválidos, preencher novamente | N | N | S | N |
-| Dados obrigatórios não fornecidos    | N | N | N | S |
+| Condição                             | 1 | 2 | 3 |
+|--------------------------------------|---|---|---|
+| Novos dados válidos                  | S | N | S |
+| Dados obrigatórios preenchidos       | S | S | N |
+| **Ações**                            |   |   |   |
+| Confirmação de atualização           | S | N | N |
+| Dados inválidos, preencher novamente | N | S | N |
+| Dados obrigatórios não fornecidos    | N | N | S |
 	
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja a entidade "Dojô do Jô" cadastrada com todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Entidade;
+4. Preencher Nome com "Dojô do Jô";
+5. Selecionar "Dojô do Jô";
+6. Modificar Número em Endereço para 99; 
+7. Adicionar Telefone 2: 11955891478;
+8. Clicar em atualizar;
+9. Verificar se a tela de confirmação de atualização foi exibida;
+10. Verificar se os dados foram atualizados.
+
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja a entidade "Dojô do Jô" cadastrada com todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Entidade;
+4. Preencher Nome com "Dojô do Jô";
+5. Selecionar "Dojô do Jô";
+6. Alterar campos:
+   - CNPJ para: abcd;
+   - Número de Endereço para: abcd;
+7. Clicar em atualizar;
+8. Verificar se aviso de "dados inválidos" foi exibido;
+9. Verificar se os dados não foram atualizados.
+
+#### Cenário 3
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja a entidade "Dojô do Jô" cadastrada com todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Entidade;
+4. Preencher Nome com "Dojô do Jô";
+5. Selecionar "Dojô do Jô";
+6. Excluir campos:
+   - CNPJ;
+7. Clicar em atualizar;
+8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
+9. Verificar se os dados não foram atualizados.
 
