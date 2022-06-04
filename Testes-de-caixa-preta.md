@@ -120,7 +120,25 @@ a execução destes.
 | **Ações**                            |   |   |
 | Possíveis alunos encontrados         | S | N |
 | Sistema informa aluno não encontrado | N | S |
-	
+
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que haja apenas o aluno "Fulano da Silva" cadastrado;
+3. Clique em Buscar Aluno;
+4. Preencher o Nome com "Fulano da Silva";
+5. Verifique se o aluno "Fulano da Silva" foi encontrado.
+
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que haja apenas o aluno "Fulano da Silva" cadastrado;
+3. Clique em Buscar Aluno;
+4. Preencher o Nome com "Cleiton";
+5. Verificar se houve mensagem de "aluno não encontrado".
+
 ## E3 - Atualizar Aluno
 ### Tabela de cenário
 
@@ -276,6 +294,23 @@ a execução destes.
 | Possíveis professores encontrados        | S | N |
 | Sistema informa professor não encontrado | N | S |
 
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que haja apenas o professor "Pro Fessor" cadastrado;
+3. Clique em Buscar Professor;
+4. Preencher o Nome com "Pro Fessor";
+5. Verifique se o professor "Fulano da Silva" foi encontrado.
+
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que haja apenas o professor "Pro Fessor" cadastrado;
+3. Clique em Buscar Professor;
+4. Preencher o Nome com "Cleiton";
+5. Verificar se houve mensagem de "professor não encontrado".
 
 ## E6 - Atualizar Professor
 ### Tabela de cenário
@@ -391,6 +426,24 @@ a execução destes.
 | **Ações**                               |   |   |
 | Possíveis entidades encontradas         | S | N |
 | Sistema informa entidade não encontrada | N | S |
+
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar haja apenas a entidade "Dojô do Jô" cadastrada;
+3. Clique em Buscar Entidade;
+4. Preencher o Nome com "Dojô do Jô";
+5. Verifique se a entidade "Dojô do Jô" foi encontrada.
+
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar haja apenas a entidade "Dojô do Jô" cadastrada;
+3. Clique em Buscar Entidade;
+4. Preencher o Nome com "Yakuza";
+5. Verificar se houve mensagem de "entidade não encontrada".
 
 ## E9 - Atualizar Entidade
 ### Tabela de cenário
