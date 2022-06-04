@@ -321,6 +321,59 @@ a execução destes.
 | Dados inválidos, preencher novamente | N | S | N |
 | Dados obrigatórios não fornecidos    | N | N | S |
 
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhuma entidade cadastrada
+3. Clique em Nova Entidade;
+4. Preencha com os seguintes dados obrigatórios:
+   - **Entidade**: Dojô do Jô 
+   - **CNPJ**: 1212312300011
+   - **Telefone 1**: 11955118574
+   - **Rua**: Rua do Dojô do Jô
+   - **Número**: 12
+   - **Bairro**: Sem Criatividade
+   - **Cida...**: Bauru
+   - **Estado**: São Paulo
+   - **CEP**: 05225270
+5. Clicar em Cadastrar
+9. Verificar:
+   - Confirmação de cadastro foi exibida
+   - Telad e cadastrar entidade foi fechada
+   
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhuma entidade cadastrada;
+3. Clique em Nova Entidade;
+4. Preencha com os seguintes dados obrigatórios:
+   - **Entidade**: Dojô do Jô 
+   - **CNPJ**: abcd
+   - **Telefone 1**: abcd
+   - **Rua**: Rua do Dojô do Jô
+   - **Número**: abcd
+   - **Bairro**: Sem Criatividade
+   - **Cida...**: Bauru
+   - **Estado**: São Paulo
+   - **CEP**: abcd
+5. Clicar em Cadastrar;
+9. Verificar:
+   - Mensagem "Dados invpalidos" foi exibida
+   - Entidade não foi cadastrada no sistema
+
+#### Cenário 3
+	
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhuma Entidade cadastrada;
+3. Clique em Nova Entidade;
+4. Clicar em Cadastrar;
+5. Verificar:
+   - Mensagem "Dados obrigatórios não fornecidos" foi exibida
+   - Entidade não foi cadastrada no sistema
+
+
 ## E8 - Buscar Entidade
 ### Tabela de cenário
 
