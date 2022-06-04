@@ -90,7 +90,7 @@ a execução destes.
 7. Clicar em Adicionar, dentro da caixa de Faixas
 8. Clicar em Cadastrar
 9. Verificar:
-   - Mensagem "Dados invpalidos" foi exibida
+   - Mensagem "Dados inválidos" foi exibida
    - Aluno não foi cadastrado no sistema
 
 
@@ -103,7 +103,37 @@ a execução destes.
 5. Verificar:
    - Mensagem "Dados obrigatórios não fornecidos" foi exibida
    - Aluno não foi cadastrado no sistema	
-	
+
+### Resultados dos testes 
+#### Cenário 1 
+#### Execução
+
+1. Iniciado teste na tela inicial;
+2. Assegurada a inexistência de alunos cadastrados;
+3. Clicado em novo aluno;
+4. Digitados dados conforme descritos;
+5. Botão "Cadastrar" pressionado;
+
+![Dados-preenchidos](imgs/e1_cen1_exec.png "Dados obrigatórios e opcionais
+preenchidos")
+
+![Dados-preenchidos2](imgs/e1_cen1_exec1.png "Aba de faixas preenchida")
+
+![Dados-preenchidos3](imgs/e1_cen1_exec2.png "Aba de observações preenchida")
+
+#### Resultados obtidos
+
+1. Mensagem **Aluno cadastrado com sucesso!** foi disposta;
+2. O sistema **não** informou o número de filiado do Aluno "Fulano da Silva"; 
+   - Aberta Issue #1
+3. A aba de cadastro de alunos **foi** fechada;
+4. O aluno **foi** de fato cadastrado no sistema (segunda Figura).
+
+![Resultado1](imgs/e1_cen1_result.png "Mensagem de cadastro")
+
+![Resultado2](imgs/e1_cen1_result2.png "Aluno cadastrado no db")
+
+
 ## E2 - Buscar Aluno
 ### Tabela de cenário
 
