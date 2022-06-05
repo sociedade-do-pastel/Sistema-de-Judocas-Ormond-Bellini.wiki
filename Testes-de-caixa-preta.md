@@ -75,7 +75,7 @@ a execução destes.
 4. Assegure que haja a Entidade "Dojô do Jô" cadastrada;
 5. Clique em Novo Aluno;
 6. Preencha com os seguintes dados obrigatórios:
-   - **Nome**: Jorge Junior 
+   - **Nome**: Jorge Junior
    - **Registro CBJ**: abcdef
    - **CPF**: abcdef
    - **E-mail**: 12345
@@ -92,10 +92,12 @@ a execução destes.
 7. Clicar na aba Faixas
 8. Preencher com os seguintes dados:
    - **Cor**: Cinza
-   - **Data de Entre...**: 30 de fev de 2018
+   - **Data de Entre...**: 27 de fev de 2018
 9. Clicar em Adicionar, dentro da caixa de Faixas
-10. Clicar em Cadastrar
-11. Verificar:
+10. Selecionar Professor "Pro Fessor";
+11. Selecionar Entidade "Dojô do Jô";
+12. Clicar em Cadastrar
+13. Verificar:
     - Mensagem "Dados inválidos" foi exibida
     - Aluno não foi cadastrado no sistema
 
@@ -103,18 +105,37 @@ a execução destes.
 	
 1. Assegure que se encontre na tela inicial;
 2. Assegure que não haja nenhum aluno cadastrado;
-3. Assegure que haja o Professor "Pro Fessor" cadastrado;
-4. Assegure que haja a Entidade "Dojô do Jô" cadastrada;
-5. Clique em Novo Aluno;
-6. Clicar em Cadastrar
-7. Verificar:
+3. Clique em Novo Aluno;
+4. Clicar em Cadastrar
+5. Verificar:
    - Mensagem "Dados obrigatórios não fornecidos" foi exibida
-   - Aluno não foi cadastrado no sistema	
+   - Aluno não foi cadastrado no sistema
 
 ### Resultados dos testes 
 #### Cenário 1 
-##### Execução
-##### Resultados obtidos
+
+| Verificar                                           | Resultado     |
+|-----------------------------------------------------|---------------|
+| Mensagem "Aluno Cadastrado com Sucesso" foi exibida | Ok            |
+| Número de filiado foi informado                     | Não aconteceu |
+| Aba de cadastro foi fechada                         | Ok            |
+| Aluno foi cadastrado no sistema                     | Ok            |
+
+#### Cenário 2
+
+| Verificar                              | Resultado     |
+|----------------------------------------|---------------|
+| Mensagem "Dados inválidos" foi exibida | Não aconteceu |
+| Aluno não foi cadastrado no sistema    | Não aconteceu |
+
+
+#### Cenário 3
+
+| Verificar                                                | Resultado     |
+|----------------------------------------------------------|---------------|
+| Mensagem "Dados obrigatórios não fornecidos" foi exibida | Não aconteceu |
+| Aluno não foi cadastrado no sistema                      | Não aconteceu |
+
 ## E2 - Buscar Aluno
 ### Tabela de cenário
 
@@ -133,7 +154,7 @@ a execução destes.
 | Sistema informa aluno não encontrado | N | S |
 
 ### Roteiro de teste
-
+	
 #### Cenário 1
 
 1. Assegure que se encontre na tela inicial;
@@ -149,6 +170,19 @@ a execução destes.
 3. Clique em Buscar Aluno;
 4. Preencher o Nome com "Cleiton";
 5. Verificar se houve mensagem de "aluno não encontrado".
+
+### Resultados dos testes 
+#### Cenário 1
+
+| Verificar                              | Resultado |
+|----------------------------------------|-----------|
+| Aluno "Fulano da Silva" foi encontrado | Ok        |
+
+#### Cenário 2
+
+| Verificar                                | Resultado     |
+|------------------------------------------|---------------|
+| Houve mensagem de "aluno não encontrado" | Não aconteceu |
 
 ## E3 - Atualizar Aluno
 ### Tabela de cenário
@@ -178,22 +212,23 @@ a execução destes.
 1. Assegure que se encontre na tela inicial;
 2. Assegure que haja o aluno "Fulano da Silva" cadastrado com registro 707070 e todos os dados obrigatórios preenchidos;
 3. Clicar em Editar Aluno;
-4. Preencher Registro FPIJ com 707070;
+4. Preencher Nome com "Fulano da Silva" ;
 5. Selecionar "Fulano da Silva";
-6. Clicar na aba Faixas:
+6. Adicionar Fone 2: 11952489777
+7. Clicar na aba Faixas:
    - Selecionar Cor: Azul;
    - Preencher Data de Entreg...: 31 de mai de 2022;
    - Clicar em adicionar.
-7. Clicar em atualizar;
-8. Verificar se a tela de confirmação de atualização foi exibida;
-9. Verificar se os dados foram atualizados.
+8. Clicar em atualizar;
+9. Verificar se a tela de confirmação de atualização foi exibida;
+10. Verificar se os dados foram atualizados.
 
 #### Cenário 2
 
 1. Assegure que se encontre na tela inicial;
 2. Assegure que haja o aluno "Fulano da Silva" cadastrado com registro 707070 e todos os dados obrigatórios preenchidos;
 3. Clicar em Editar Aluno;
-4. Preencher Registro FPIJ com 707070;
+4. Preencher Nome com "Fulano da Silva";
 5. Selecionar "Fulano da Silva";
 6. Alterar campos:
    - CPF para: abcd;
@@ -208,7 +243,7 @@ a execução destes.
 1. Assegure que se encontre na tela inicial;
 2. Assegure que haja o aluno "Fulano da Silva" cadastrado com registro 707070 e todos os dados obrigatórios preenchidos;
 3. Clicar em Editar Aluno;
-4. Preencher Registro FPIJ com 707070;
+4. Preencher Nome com "Fulano da Silva";
 5. Selecionar "Fulano da Silva";
 6. Excluir campos:
    - CPF;
@@ -216,6 +251,28 @@ a execução destes.
 7. Clicar em atualizar;
 8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
 9. Verificar se os dados não foram atualizados.
+
+### Resultados dos testes 
+#### Cenário 1
+
+| Verificar                                      | Resultado |
+|------------------------------------------------|-----------|
+| Tela de confirmação de atualização foi exibida | Ok        |
+| Dados foram atualizados                        | Parcial   |
+
+#### Cenário 2
+
+| Verificar                              | Resultado     |
+|----------------------------------------|---------------|
+| Aviso de "dados inválidos" foi exibido | Não aconteceu |
+| Dados não foram atualizados            | Não aconteceu |
+
+#### Cenário 3
+
+| Verificar                                                | Resultado     |
+|----------------------------------------------------------|---------------|
+| Aviso de "dados obrigatórios não fornecidos" foi exibido | Não aconteceu |
+| Dados não foram atualizados                              | Não aconteceu |
 
 ## E4 - Adicionar Professor
 ### Tabela de cenário
