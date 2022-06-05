@@ -113,13 +113,15 @@ a execução destes.
 
 ### Resultados dos testes 
 #### Cenário 1 
-#### Execução
+##### Execução
 
 1. Iniciado teste na tela inicial;
 2. Assegurada a inexistência de alunos cadastrados;
-3. Clicado em novo aluno;
-4. Digitados dados conforme descritos;
-5. Botão "Cadastrar" pressionado;
+3. Assegurada a existência do professor "Pro Fessor";
+4. Assegurada a existência da Entidade "Dojô do Jô"
+4. Clicado em novo aluno;
+5. Digitados dados conforme descritos;
+6. Botão "Cadastrar" pressionado;
 
 ![Dados-preenchidos](imgs/e1_cen1_exec.png "Dados obrigatórios e opcionais
 preenchidos")
@@ -128,7 +130,7 @@ preenchidos")
 
 ![Dados-preenchidos3](imgs/e1_cen1_exec2.png "Aba de observações preenchida")
 
-#### Resultados obtidos
+##### Resultados obtidos
 
 1. Mensagem **Aluno cadastrado com sucesso!** foi disposta;
 2. O sistema **não** informou o número de filiado do Aluno "Fulano da Silva"; 
@@ -139,7 +141,6 @@ preenchidos")
 ![Resultado1](imgs/e1_cen1_result.png "Mensagem de cadastro")
 
 ![Resultado2](imgs/e1_cen1_result2.png "Aluno cadastrado no db")
-
 
 ## E2 - Buscar Aluno
 ### Tabela de cenário
@@ -313,7 +314,7 @@ preenchidos")
 1. Assegure que se encontre na tela inicial;
 2. Assegure que não haja nenhum professor cadastrado;
 3. Assegure que haja a Entidade "Dojô do Jô" cadastrada;
-4. Assegurar que haja o aluno Fulado da Silva cadastrado;
+4. Assegurar que haja o aluno Fulano da Silva cadastrado;
 5. Clique em Novo Professor;
 6. Clicar em Sim na tela de confirmação;
 7. Digitar "Fulano da Silva" em nome;
@@ -365,6 +366,15 @@ preenchidos")
    - Mensagem "Dados obrigatórios não fornecidos" foi exibida
    - Professor não foi cadastrado no sistema	
 
+### Resultados dos testes
+#### Cenário 1
+1. Assegurada posição na tela inicial;
+2. Assegurada a inexistência de outros professores;
+3. Entidade "Dojô do Jô" está cadastrada;
+##### Execução
+1. 
+##### Resultados obtidos
+
 ## E5 - Buscar Professor
 ### Tabela de cenário
 
@@ -400,6 +410,10 @@ preenchidos")
 4. Preencher o Nome com "Cleiton";
 5. Verificar se houve mensagem de "professor não encontrado".
 
+### Resultados dos testes
+#### Cenário 1
+##### Execução
+##### Resultados obtidos
 ## E6 - Atualizar Professor
 ### Tabela de cenário
 
@@ -507,7 +521,8 @@ preenchidos")
 5. Clicar em Cadastrar
 9. Verificar:
    - Confirmação de cadastro foi exibida
-   - Telad e cadastrar entidade foi fechada
+   - Tela de cadastrar entidade foi fechada
+   - Se a Entidade foi cadastrada
    
 #### Cenário 2
 
@@ -526,7 +541,7 @@ preenchidos")
    - **CEP**: abcd
 5. Clicar em Cadastrar;
 9. Verificar:
-   - Mensagem "Dados invpalidos" foi exibida
+   - Mensagem "Dados inválidos" foi exibida
    - Entidade não foi cadastrada no sistema
 
 #### Cenário 3
@@ -540,6 +555,70 @@ preenchidos")
    - Entidade não foi cadastrada no sistema
 
 
+### Resultados dos testes
+#### Cenário 1
+##### Execução
+1. Assegurado posicionamento na tela inicial;
+2. Assegurado que nenhuma entidade não esté cadastrada;
+3. Clicado em "Nova Entidade";
+4. Preenchidos dados conforme listados;
+5. Pressionado botão "Cadastrar"
+6. Sistema respondeu com "Entidade cadastrada com sucesso!"
+
+![e7_cen11](imgs/e7_cen1_exec1.png)
+![e7_cen12](imgs/e7_cen1_exec2.png)
+![e7_cen13](imgs/e7_cen1_exec3.png)
+
+##### Resultados obtidos
+
+**Entidade** foi de fato cadastrada. Resultado dos testes: **PASSA**
+
+![e7_cen13](imgs/e7_cen1_result1.png)
+
+#### Cenário 2 
+##### Execução 
+1. Assegurada posição na tela inicial;
+2. Assegurado que não há nenhuma entidade cadastrada;
+3. Pressionado botão "Nova Entidade";
+4. Preenchidos dados descritos no roteiro de teste;
+5. Pressionado botão "Cadastrar";
+6. Observada mensagem "Entidade cadastrada com sucesso!"
+
+![e7_cen21](imgs/e7_cen2_exec1.png)
+![e7_cen22](imgs/e7_cen2_exec2.png)
+![e7_cen23](imgs/e7_cen2_exec3.png)
+
+##### Resultados obtidos
+1. Dados inválidos foram inseridos;
+2. A Entidade é cadastrada sem apresentar a mensagem de erro descrita nos casos
+   de uso/roteiro de teste;
+   - Aberta *issue* #2
+3.Teste **NÃO PASSA**
+
+![e7_cen24](imgs/e7_cen2_result1.png)
+
+#### Cenário 3 
+##### Execução
+1. Assegurada posição na tela inicial;
+2. Assegurado que não há nenhuma Entidade cadastrada;
+3. Pressionado botão "Nova Entidade";
+4. Preenchidos dados descritos no roteiro de teste;
+5. Pressionado botão "Cadastrar";
+6. Observada mensagem "Entidade cadastrada com sucesso!"
+
+![e7_cen31](imgs/e7_cen3_exec1.png)
+![e7_cen32](imgs/e7_cen3_exec2.png)
+![e7_cen33](imgs/e7_cen3_exec3.png)
+
+##### Resultados obtidos
+1. Dados obrigatórios **não** foram inseridos;
+2. A Entidade é cadastrada sem apresentar a mensagem de erro descrita nos casos
+   de uso/roteiro de teste;
+	- Aberta *issue* #3
+3. Teste **NÃO PASSA**
+
+![e7_cen34](imgs/e7_cen3_result1.png)
+
 ## E8 - Buscar Entidade
 ### Tabela de cenário
 
@@ -548,7 +627,7 @@ preenchidos")
 | Cenário 1 | Fluxo Principal |                       |
 | Cenário 2 | Fluxo Principal | Fluxo Alternativo 4.a |
 
-
+	
 ### Tabela de decisão
 
 | Condição                                | 1 | 2 |
@@ -576,15 +655,53 @@ preenchidos")
 4. Preencher o Nome com "Yakuza";
 5. Verificar se houve mensagem de "entidade não encontrada".
 
+### Resultados dos testes
+#### Cenário 1
+##### Execução
+1. Assegurada presença na tela inicial;
+2. Assegurada existência da Entidade "Dojô do Jô" e que essa é a única
+   existente;
+3. Pressionado botão "Buscar Entidade";
+4. Preenchido "Nome" com informação fornecida;
+5. Observada a Entidade "Dojô do Jô" presente na tabela;
+
+![e8_cen11](imgs/e8_cen1_exec1.png)
+
+##### Resultados obtidos
+
+1. Notada presença do valor "Dojô do Jô";
+2. Teste **PASSA**
+
+![e8_cen12](imgs/e8_cen1_result1.png)
+
+#### Cenário 2
+##### Execução
+1. Assegurada presença na tela inicial;
+2. Assegurada existência da Entidade "Dojô do Jô" e que essa é a única
+   existente;
+3. Pressionado botão "Buscar Entidade";
+4. Preenchido "Nome" com informação fornecida, "Yakuza";
+5. Observada a tabela de resultados vazia;
+
+![e8_cen21](imgs/e8_cen2_exec1.png)
+![e8_cen22](imgs/e8_cen2_exec2.png)
+
+##### Resultados obtidos
+
+1. Nenhuma mensagem de erro em relação ao não encontro da Entidade foi fornecida;
+   - Issue #4
+2. Teste **NÃO PASSA**
+
+![e8_cen23](imgs/e8_cen2_result1.png)
+
 ## E9 - Atualizar Entidade
 ### Tabela de cenário
 
 | Nome      |                 |                       |
 |-----------|-----------------|-----------------------|
 | Cenário 1 | Fluxo Principal |                       |
-| Cenário 2 | Fluxo Principal | Fluxo Alternativo 3.a |
-| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6.a |
-| Cenário 4 | Fluxo Principal | Fluxo Alternativo 6.b |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 6.a |
+| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6.b |
 
 ### Tabela de decisão
 
@@ -605,12 +722,13 @@ preenchidos")
 2. Assegure que haja a entidade "Dojô do Jô" cadastrada com todos os dados obrigatórios preenchidos;
 3. Clicar em Editar Entidade;
 4. Preencher Nome com "Dojô do Jô";
-5. Selecionar "Dojô do Jô";
-6. Modificar Número em Endereço para 99; 
-7. Adicionar Telefone 2: 11955891478;
-8. Clicar em atualizar;
-9. Verificar se a tela de confirmação de atualização foi exibida;
-10. Verificar se os dados foram atualizados.
+5. Pressionar botão "Buscar"
+6. Selecionar "Dojô do Jô";
+7. Modificar Número em Endereço para 99; 
+8. Adicionar Telefone 2: 11955891478;
+9. Clicar em atualizar;
+10. Verificar se a tela de confirmação de atualização foi exibida;
+11. Verificar se os dados foram atualizados.
 
 #### Cenário 2
 
@@ -639,3 +757,77 @@ preenchidos")
 8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
 9. Verificar se os dados não foram atualizados.
 
+### Resultados dos testes
+#### Cenário 1 
+##### Execução
+
+1. Assegurada presença na tela inicial;
+2. Assegurada existência da Entidade "Dojô do Jô" e que essa é a única
+   existente com todos os dados obrigatórios preenchidos;
+3. Preenchido Nome com "Dojô do Jô";
+4. Pressionado botão "Buscar";
+5. Modificados dados conforme solicitado;
+6. Pressionado botão "Atualizar";
+7. Notada mensagem "Entidade alterada com sucesso!"
+
+![e9_cen11](imgs/e9_cen1_exec1.png)
+![e9_cen12](imgs/e9_cen1_exec2.png)
+![e9_cen13](imgs/e9_cen1_exec3.png)
+![e9_cen14](imgs/e9_cen1_exec4.png)
+![e9_cen15](imgs/e9_cen1_exec5.png)
+![e9_cen16](imgs/e9_cen1_exec6.png)
+
+##### Resultados obtidos
+
+1. Dados foram de fato atualizados;
+2. Mensagem de atualização foi fornecida;
+3. Teste **PASSA**
+![e9_cen17](imgs/e9_cen1_result1.png)
+
+#### Cenário 2
+##### Execução
+
+1. Assegurada presença na tela inicial;
+2. Assegurada existência da Entidade "Dojô do Jô" e que essa é a única
+   existente com todos os dados obrigatórios preenchidos;
+3. Preenchido Nome com "Dojô do Jô";
+4. Pressionado botão "Buscar";
+5. Modificados dados conforme solicitado;
+6. Pressionado botão "Atualizar";
+7. Notada mensagem "Entidade alterada com sucesso!"
+
+![e9_cen21](imgs/e9_cen2_exec1.png)
+![e9_cen22](imgs/e9_cen2_exec2.png)
+![e9_cen23](imgs/e9_cen2_exec3.png)
+	
+##### Resultados obtidos
+
+1. O sistema "Aceita" os dados inválidos fornecidos;
+2. O sistema altera os dados da Entidade existente com tais dados;
+   - Issue #5
+
+![e9_cen24](imgs/e9_cen2_result1.png)
+
+#### Cenário 3
+##### Execução
+
+1. Assegurada presença na tela inicial;
+2. Assegurada existência da Entidade "Dojô do Jô" e que essa é a única
+   existente com todos os dados obrigatórios preenchidos;
+3. Preenchido Nome com "Dojô do Jô";
+4. Pressionado botão "Buscar";
+5. Excluídos dados (CNPJ) conforme solicitado;
+6. Pressionado botão "Atualizar";
+7. Notada mensagem "Entidade alterada com sucesso!"
+
+![e9_cen31](imgs/e9_cen3_exec1.png)
+![e9_cen32](imgs/e9_cen3_exec1.png)
+
+##### Resultados obtidos
+1. Não foi fornecida uma mensagem de erro para a ocasião de dados obrigatórios
+   faltantes;
+2. Mesmo assim os dados são alterados no banco de dados;
+   - Issue #6
+
+![e9_cen33](imgs/e9_cen3_result1.png)
+   
