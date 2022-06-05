@@ -152,9 +152,8 @@ a execução destes.
 | Nome      |                 |                       |
 |-----------|-----------------|-----------------------|
 | Cenário 1 | Fluxo Principal |                       |
-| Cenário 2 | Fluxo Principal | Fluxo Alternativo 3.a |
 | Cenário 2 | Fluxo Principal | Fluxo Alternativo 6.a |
-| Cenário 2 | Fluxo Principal | Fluxo Alternativo 6.b |
+| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6.b |
 
 ### Tabela de decisão
 
@@ -377,9 +376,8 @@ a execução destes.
 | Nome      |                 |                       |
 |-----------|-----------------|-----------------------|
 | Cenário 1 | Fluxo Principal |                       |
-| Cenário 2 | Fluxo Principal | Fluxo Alternativo 3.a |
-| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6.a |
-| Cenário 4 | Fluxo Principal | Fluxo Alternativo 6.b |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 6.a |
+| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6.b |
 
 ### Tabela de decisão 
 
