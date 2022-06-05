@@ -111,31 +111,6 @@ a execução destes.
    - Mensagem "Dados obrigatórios não fornecidos" foi exibida
    - Aluno não foi cadastrado no sistema
 
-### Resultados dos testes 
-#### Cenário 1 
-
-| Verificar                                           | Resultado     |
-|-----------------------------------------------------|---------------|
-| Mensagem "Aluno Cadastrado com Sucesso" foi exibida | Ok            |
-| Número de filiado foi informado                     | Não aconteceu |
-| Aba de cadastro foi fechada                         | Ok            |
-| Aluno foi cadastrado no sistema                     | Ok            |
-
-#### Cenário 2
-
-| Verificar                              | Resultado     |
-|----------------------------------------|---------------|
-| Mensagem "Dados inválidos" foi exibida | Não aconteceu |
-| Aluno não foi cadastrado no sistema    | Não aconteceu |
-
-
-#### Cenário 3
-
-| Verificar                                                | Resultado     |
-|----------------------------------------------------------|---------------|
-| Mensagem "Dados obrigatórios não fornecidos" foi exibida | Não aconteceu |
-| Aluno não foi cadastrado no sistema                      | Não aconteceu |
-
 ## E2 - Buscar Aluno
 ### Tabela de cenário
 
@@ -170,19 +145,6 @@ a execução destes.
 3. Clique em Buscar Aluno;
 4. Preencher o Nome com "Cleiton";
 5. Verificar se houve mensagem de "aluno não encontrado".
-
-### Resultados dos testes 
-#### Cenário 1
-
-| Verificar                              | Resultado |
-|----------------------------------------|-----------|
-| Aluno "Fulano da Silva" foi encontrado | Ok        |
-
-#### Cenário 2
-
-| Verificar                                | Resultado     |
-|------------------------------------------|---------------|
-| Houve mensagem de "aluno não encontrado" | Não aconteceu |
 
 ## E3 - Atualizar Aluno
 ### Tabela de cenário
@@ -251,28 +213,6 @@ a execução destes.
 7. Clicar em atualizar;
 8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
 9. Verificar se os dados não foram atualizados.
-
-### Resultados dos testes 
-#### Cenário 1
-
-| Verificar                                      | Resultado |
-|------------------------------------------------|-----------|
-| Tela de confirmação de atualização foi exibida | Ok        |
-| Dados foram atualizados                        | Parcial   |
-
-#### Cenário 2
-
-| Verificar                              | Resultado     |
-|----------------------------------------|---------------|
-| Aviso de "dados inválidos" foi exibido | Não aconteceu |
-| Dados não foram atualizados            | Não aconteceu |
-
-#### Cenário 3
-
-| Verificar                                                | Resultado     |
-|----------------------------------------------------------|---------------|
-| Aviso de "dados obrigatórios não fornecidos" foi exibido | Não aconteceu |
-| Dados não foram atualizados                              | Não aconteceu |
 
 ## E4 - Adicionar Professor
 ### Tabela de cenário
@@ -396,6 +336,344 @@ a execução destes.
    - Mensagem "Dados obrigatórios não fornecidos" foi exibida
    - Professor não foi cadastrado no sistema	
 
+## E5 - Buscar Professor
+### Tabela de cenário
+
+| Nome      |                 |                       |
+|-----------|-----------------|-----------------------|
+| Cenário 1 | Fluxo Principal |                       |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 4.a |
+
+### Tabela de decisão
+
+| Condição                                 | 1 | 2 |
+|------------------------------------------|---|---|
+| Dados existentes preenchidos             | S | N |
+| **Ações**                                |   |   |
+| Possíveis professores encontrados        | S | N |
+| Sistema informa professor não encontrado | N | S |
+
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que haja apenas o professor "Pro Fessor" cadastrado;
+3. Clique em Buscar Professor;
+4. Preencher o Nome com "Pro Fessor";
+5. Verifique se o professor "Pro Fessor" foi encontrado.
+
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que haja apenas o professor "Pro Fessor" cadastrado;
+3. Clique em Buscar Professor;
+4. Preencher o Nome com "Cleiton";
+5. Verificar se houve mensagem de "professor não encontrado".
+
+## E6 - Atualizar Professor
+### Tabela de cenário
+
+| Nome      |                 |                       |
+|-----------|-----------------|-----------------------|
+| Cenário 1 | Fluxo Principal |                       |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 3.a |
+| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6.a |
+| Cenário 4 | Fluxo Principal | Fluxo Alternativo 6.b |
+
+### Tabela de decisão 
+
+| Condição                             | 1 | 2 | 3 |
+|--------------------------------------|---|---|---|
+| Novos dados válidos                  | S | N | S |
+| Dados obrigatórios preenchidos       | S | S | N |
+| **Ações**                            |   |   |   |
+| Confirmação de atualização           | S | N | S |
+| Dados inválidos, preencher novamente | N | S | N |
+| Dados obrigatórios não fornecidos    | N | N | S |
+
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja o professor "Pro Fessor" cadastrado com registro 126578 e todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Professor;
+4. Preencher Registro FPIJ com 126578;
+5. Selecionar "Pro Fessor";
+6. Clicar na aba Faixas:
+   - Selecionar Cor: Coral 6º Dan;
+   - Preencher Data de Entreg...: 31 de mai de 2022;
+   - Clicar em adicionar.
+7. Clicar em atualizar;
+8. Verificar se a tela de confirmação de atualização foi exibida;
+9. Verificar se os dados foram atualizados.
+
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja o professor "Pro Fessor" cadastrado com registro 126578 e todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Professor;
+4. Preencher Registro FPIJ com 126578;
+5. Selecionar "Pro Fessor";
+6. Alterar campos:
+   - CPF para: abcd;
+   - RG: abcd;
+   - Data de Nascimen... para: abcd.
+7. Clicar em atualizar;
+8. Verificar se aviso de "dados inválidos" foi exibido;
+9. Verificar se os dados não foram atualizados.
+
+#### Cenário 3
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja o professor "Pro Fessor" cadastrado com registro 126578 e todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Professor;
+4. Preencher Registro FPIJ com 126578;
+5. Selecionar "Pro Fessor";
+6. Excluir campos:
+   - CPF;
+   - RG.
+7. Clicar em atualizar;
+8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
+9. Verificar se os dados não foram atualizados.
+   
+## E7 - Adicionar Entidade
+### Tabela de cenário
+
+| Nome      |                 |                       |
+|-----------|-----------------|-----------------------|
+| Cenário 1 | Fluxo Principal |                       |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 5.a |
+| Cenário 3 | Fluxo Principal | Fluxo Alternativo 5.b |
+
+### Tabela de decisão 
+
+| Condição                             | 1 | 2 | 3 |
+|--------------------------------------|---|---|---|
+| Dados de entidade válidos            | S | N | S |
+| Dados obrigatórios preenchidos       | S | S | N |
+| **Ações**                            |   |   |   |
+| Confirmação de cadastro              | S | N | N |
+| Dados inválidos, preencher novamente | N | S | N |
+| Dados obrigatórios não fornecidos    | N | N | S |
+
+### Roteiro de teste
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhuma entidade cadastrada
+3. Clique em Nova Entidade;
+4. Preencha com os seguintes dados obrigatórios:
+   - **Entidade**: Dojô do Jô 
+   - **CNPJ**: 1212312300011
+   - **Telefone 1**: 11955118574
+   - **Rua**: Rua do Dojô do Jô
+   - **Número**: 12
+   - **Bairro**: Sem Criatividade
+   - **Cida...**: Bauru
+   - **Estado**: São Paulo
+   - **CEP**: 05225270
+5. Clicar em Cadastrar
+9. Verificar:
+   - Confirmação de cadastro foi exibida
+   - Tela de cadastrar entidade foi fechada
+   - Se a Entidade foi cadastrada
+   
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhuma entidade cadastrada;
+3. Clique em Nova Entidade;
+4. Preencha com os seguintes dados obrigatórios:
+   - **Entidade**: Dojô do Jô 
+   - **CNPJ**: abcd
+   - **Telefone 1**: abcd
+   - **Rua**: Rua do Dojô do Jô
+   - **Número**: abcd
+   - **Bairro**: Sem Criatividade
+   - **Cida...**: Bauru
+   - **Estado**: São Paulo
+   - **CEP**: abcd
+5. Clicar em Cadastrar;
+9. Verificar:
+   - Mensagem "Dados inválidos" foi exibida
+   - Entidade não foi cadastrada no sistema
+
+#### Cenário 3
+	
+1. Assegure que se encontre na tela inicial;
+2. Assegurar que não haja nenhuma Entidade cadastrada;
+3. Clique em Nova Entidade;
+4. Clicar em Cadastrar;
+5. Verificar:
+   - Mensagem "Dados obrigatórios não fornecidos" foi exibida
+   - Entidade não foi cadastrada no sistema
+
+
+## E8 - Buscar Entidade
+### Tabela de cenário
+
+| Nome      |                 |                       |
+|-----------|-----------------|-----------------------|
+| Cenário 1 | Fluxo Principal |                       |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 4.a |
+
+	
+### Tabela de decisão
+
+| Condição                                | 1 | 2 |
+|-----------------------------------------|---|---|
+| Dados existentes preenchidos            | S | N |
+| **Ações**                               |   |   |
+| Possíveis entidades encontradas         | S | N |
+| Sistema informa entidade não encontrada | N | S |
+
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar haja apenas a entidade "Dojô do Jô" cadastrada;
+3. Clique em Buscar Entidade;
+4. Preencher o Nome com "Dojô do Jô";
+5. Verifique se a entidade "Dojô do Jô" foi encontrada.
+
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegurar haja apenas a entidade "Dojô do Jô" cadastrada;
+3. Clique em Buscar Entidade;
+4. Preencher o Nome com "Yakuza";
+5. Verificar se houve mensagem de "entidade não encontrada".
+
+## E9 - Atualizar Entidade
+### Tabela de cenário
+
+| Nome      |                 |                       |
+|-----------|-----------------|-----------------------|
+| Cenário 1 | Fluxo Principal |                       |
+| Cenário 2 | Fluxo Principal | Fluxo Alternativo 6.a |
+| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6.b |
+
+### Tabela de decisão
+
+| Condição                             | 1 | 2 | 3 |
+|--------------------------------------|---|---|---|
+| Novos dados válidos                  | S | N | S |
+| Dados obrigatórios preenchidos       | S | S | N |
+| **Ações**                            |   |   |   |
+| Confirmação de atualização           | S | N | N |
+| Dados inválidos, preencher novamente | N | S | N |
+| Dados obrigatórios não fornecidos    | N | N | S |
+	
+### Roteiro de teste
+
+#### Cenário 1
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja a entidade "Dojô do Jô" cadastrada com todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Entidade;
+4. Preencher Nome com "Dojô do Jô";
+5. Pressionar botão "Buscar"
+6. Selecionar "Dojô do Jô";
+7. Modificar Número em Endereço para 99; 
+8. Adicionar Telefone 2: 11955891478;
+9. Clicar em atualizar;
+10. Verificar se a tela de confirmação de atualização foi exibida;
+11. Verificar se os dados foram atualizados.
+
+#### Cenário 2
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja a entidade "Dojô do Jô" cadastrada com todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Entidade;
+4. Preencher Nome com "Dojô do Jô";
+5. Selecionar "Dojô do Jô";
+6. Alterar campos:
+   - CNPJ para: abcd;
+   - Número de Endereço para: abcd;
+7. Clicar em atualizar;
+8. Verificar se aviso de "dados inválidos" foi exibido;
+9. Verificar se os dados não foram atualizados.
+
+#### Cenário 3
+
+1. Assegure que se encontre na tela inicial;
+2. Assegure que haja a entidade "Dojô do Jô" cadastrada com todos os dados obrigatórios preenchidos;
+3. Clicar em Editar Entidade;
+4. Preencher Nome com "Dojô do Jô";
+5. Selecionar "Dojô do Jô";
+6. Excluir campos:
+   - CNPJ;
+7. Clicar em atualizar;
+8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
+9. Verificar se os dados não foram atualizados.
+
+# Elaboração dos testes
+## E1
+### Resultados dos testes 
+#### Cenário 1 
+
+| Verificar                                           | Resultado     |
+|-----------------------------------------------------|---------------|
+| Mensagem "Aluno Cadastrado com Sucesso" foi exibida | Ok            |
+| Número de filiado foi informado                     | Não aconteceu |
+| Aba de cadastro foi fechada                         | Ok            |
+| Aluno foi cadastrado no sistema                     | Ok            |
+
+#### Cenário 2
+
+| Verificar                              | Resultado     |
+|----------------------------------------|---------------|
+| Mensagem "Dados inválidos" foi exibida | Não aconteceu |
+| Aluno não foi cadastrado no sistema    | Não aconteceu |
+
+
+#### Cenário 3
+
+| Verificar                                                | Resultado     |
+|----------------------------------------------------------|---------------|
+| Mensagem "Dados obrigatórios não fornecidos" foi exibida | Não aconteceu |
+| Aluno não foi cadastrado no sistema                      | Não aconteceu |
+
+## E2
+### Resultados dos testes 
+#### Cenário 1
+
+| Verificar                              | Resultado |
+|----------------------------------------|-----------|
+| Aluno "Fulano da Silva" foi encontrado | Ok        |
+
+#### Cenário 2
+
+| Verificar                                | Resultado     |
+|------------------------------------------|---------------|
+| Houve mensagem de "aluno não encontrado" | Não aconteceu |
+
+## E3
+### Resultados dos testes 
+#### Cenário 1
+
+| Verificar                                      | Resultado |
+|------------------------------------------------|-----------|
+| Tela de confirmação de atualização foi exibida | Ok        |
+| Dados foram atualizados                        | Parcial   |
+
+#### Cenário 2
+
+| Verificar                              | Resultado     |
+|----------------------------------------|---------------|
+| Aviso de "dados inválidos" foi exibido | Não aconteceu |
+| Dados não foram atualizados            | Não aconteceu |
+
+#### Cenário 3
+
+| Verificar                                                | Resultado     |
+|----------------------------------------------------------|---------------|
+| Aviso de "dados obrigatórios não fornecidos" foi exibido | Não aconteceu |
+| Dados não foram atualizados                              | Não aconteceu |
+## E4
 ### Resultados dos testes
 #### Cenário 1
 ##### Execução
@@ -482,42 +760,8 @@ a execução destes.
    - Issue #10
    
 ![e4_cen43](imgs/e4_cen4_result1.png)
-   
-## E5 - Buscar Professor
-### Tabela de cenário
 
-| Nome      |                 |                       |
-|-----------|-----------------|-----------------------|
-| Cenário 1 | Fluxo Principal |                       |
-| Cenário 2 | Fluxo Principal | Fluxo Alternativo 4.a |
-
-### Tabela de decisão
-
-| Condição                                 | 1 | 2 |
-|------------------------------------------|---|---|
-| Dados existentes preenchidos             | S | N |
-| **Ações**                                |   |   |
-| Possíveis professores encontrados        | S | N |
-| Sistema informa professor não encontrado | N | S |
-
-### Roteiro de teste
-
-#### Cenário 1
-
-1. Assegure que se encontre na tela inicial;
-2. Assegurar que haja apenas o professor "Pro Fessor" cadastrado;
-3. Clique em Buscar Professor;
-4. Preencher o Nome com "Pro Fessor";
-5. Verifique se o professor "Pro Fessor" foi encontrado.
-
-#### Cenário 2
-
-1. Assegure que se encontre na tela inicial;
-2. Assegurar que haja apenas o professor "Pro Fessor" cadastrado;
-3. Clique em Buscar Professor;
-4. Preencher o Nome com "Cleiton";
-5. Verificar se houve mensagem de "professor não encontrado".
-
+## E5
 ### Resultados dos testes
 #### Cenário 1
 ##### Execução
@@ -545,73 +789,8 @@ a execução destes.
 
 ![e5_cen51](imgs/e5_cen1_result1.png)
 
-## E6 - Atualizar Professor
-### Tabela de cenário
 
-| Nome      |                 |                       |
-|-----------|-----------------|-----------------------|
-| Cenário 1 | Fluxo Principal |                       |
-| Cenário 2 | Fluxo Principal | Fluxo Alternativo 3.a |
-| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6.a |
-| Cenário 4 | Fluxo Principal | Fluxo Alternativo 6.b |
-
-### Tabela de decisão 
-
-| Condição                             | 1 | 2 | 3 |
-|--------------------------------------|---|---|---|
-| Novos dados válidos                  | S | N | S |
-| Dados obrigatórios preenchidos       | S | S | N |
-| **Ações**                            |   |   |   |
-| Confirmação de atualização           | S | N | S |
-| Dados inválidos, preencher novamente | N | S | N |
-| Dados obrigatórios não fornecidos    | N | N | S |
-
-### Roteiro de teste
-
-#### Cenário 1
-
-1. Assegure que se encontre na tela inicial;
-2. Assegure que haja o professor "Pro Fessor" cadastrado com registro 126578 e todos os dados obrigatórios preenchidos;
-3. Clicar em Editar Professor;
-4. Preencher Registro FPIJ com 126578;
-5. Selecionar "Pro Fessor";
-6. Clicar na aba Faixas:
-   - Selecionar Cor: Coral 6º Dan;
-   - Preencher Data de Entreg...: 31 de mai de 2022;
-   - Clicar em adicionar.
-7. Clicar em atualizar;
-8. Verificar se a tela de confirmação de atualização foi exibida;
-9. Verificar se os dados foram atualizados.
-
-#### Cenário 2
-
-1. Assegure que se encontre na tela inicial;
-2. Assegure que haja o professor "Pro Fessor" cadastrado com registro 126578 e todos os dados obrigatórios preenchidos;
-3. Clicar em Editar Professor;
-4. Preencher Registro FPIJ com 126578;
-5. Selecionar "Pro Fessor";
-6. Alterar campos:
-   - CPF para: abcd;
-   - RG: abcd;
-   - Data de Nascimen... para: abcd.
-7. Clicar em atualizar;
-8. Verificar se aviso de "dados inválidos" foi exibido;
-9. Verificar se os dados não foram atualizados.
-
-#### Cenário 3
-
-1. Assegure que se encontre na tela inicial;
-2. Assegure que haja o professor "Pro Fessor" cadastrado com registro 126578 e todos os dados obrigatórios preenchidos;
-3. Clicar em Editar Professor;
-4. Preencher Registro FPIJ com 126578;
-5. Selecionar "Pro Fessor";
-6. Excluir campos:
-   - CPF;
-   - RG.
-7. Clicar em atualizar;
-8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
-9. Verificar se os dados não foram atualizados.
-   
+## E6 
 ### Resultados dos testes
 #### Cenário 1
 ##### Execução
@@ -661,86 +840,14 @@ a execução destes.
 7. Notada mensagem de dados atualizados;
 
 ##### Resultados obtidos
+
 1. A mensagem de dados obrigatórios não preenchidos não foi exibida;
    - Issue #16
 2. O sistema atualiza os dados do professor, mesmo este não contendo dados obrigatórios;
    - Issue #17
    
 ![e6_cen31](imgs/e6_cen3_exec1.png)
-
-## E7 - Adicionar Entidade
-### Tabela de cenário
-
-| Nome      |                 |                       |
-|-----------|-----------------|-----------------------|
-| Cenário 1 | Fluxo Principal |                       |
-| Cenário 2 | Fluxo Principal | Fluxo Alternativo 5.a |
-| Cenário 3 | Fluxo Principal | Fluxo Alternativo 5.b |
-
-### Tabela de decisão 
-
-| Condição                             | 1 | 2 | 3 |
-|--------------------------------------|---|---|---|
-| Dados de entidade válidos            | S | N | S |
-| Dados obrigatórios preenchidos       | S | S | N |
-| **Ações**                            |   |   |   |
-| Confirmação de cadastro              | S | N | N |
-| Dados inválidos, preencher novamente | N | S | N |
-| Dados obrigatórios não fornecidos    | N | N | S |
-
-### Roteiro de teste
-#### Cenário 1
-
-1. Assegure que se encontre na tela inicial;
-2. Assegurar que não haja nenhuma entidade cadastrada
-3. Clique em Nova Entidade;
-4. Preencha com os seguintes dados obrigatórios:
-   - **Entidade**: Dojô do Jô 
-   - **CNPJ**: 1212312300011
-   - **Telefone 1**: 11955118574
-   - **Rua**: Rua do Dojô do Jô
-   - **Número**: 12
-   - **Bairro**: Sem Criatividade
-   - **Cida...**: Bauru
-   - **Estado**: São Paulo
-   - **CEP**: 05225270
-5. Clicar em Cadastrar
-9. Verificar:
-   - Confirmação de cadastro foi exibida
-   - Tela de cadastrar entidade foi fechada
-   - Se a Entidade foi cadastrada
-   
-#### Cenário 2
-
-1. Assegure que se encontre na tela inicial;
-2. Assegurar que não haja nenhuma entidade cadastrada;
-3. Clique em Nova Entidade;
-4. Preencha com os seguintes dados obrigatórios:
-   - **Entidade**: Dojô do Jô 
-   - **CNPJ**: abcd
-   - **Telefone 1**: abcd
-   - **Rua**: Rua do Dojô do Jô
-   - **Número**: abcd
-   - **Bairro**: Sem Criatividade
-   - **Cida...**: Bauru
-   - **Estado**: São Paulo
-   - **CEP**: abcd
-5. Clicar em Cadastrar;
-9. Verificar:
-   - Mensagem "Dados inválidos" foi exibida
-   - Entidade não foi cadastrada no sistema
-
-#### Cenário 3
-	
-1. Assegure que se encontre na tela inicial;
-2. Assegurar que não haja nenhuma Entidade cadastrada;
-3. Clique em Nova Entidade;
-4. Clicar em Cadastrar;
-5. Verificar:
-   - Mensagem "Dados obrigatórios não fornecidos" foi exibida
-   - Entidade não foi cadastrada no sistema
-
-
+## E7
 ### Resultados dos testes
 #### Cenário 1
 ##### Execução
@@ -805,42 +912,7 @@ a execução destes.
 
 ![e7_cen34](imgs/e7_cen3_result1.png)
 
-## E8 - Buscar Entidade
-### Tabela de cenário
-
-| Nome      |                 |                       |
-|-----------|-----------------|-----------------------|
-| Cenário 1 | Fluxo Principal |                       |
-| Cenário 2 | Fluxo Principal | Fluxo Alternativo 4.a |
-
-	
-### Tabela de decisão
-
-| Condição                                | 1 | 2 |
-|-----------------------------------------|---|---|
-| Dados existentes preenchidos            | S | N |
-| **Ações**                               |   |   |
-| Possíveis entidades encontradas         | S | N |
-| Sistema informa entidade não encontrada | N | S |
-
-### Roteiro de teste
-
-#### Cenário 1
-
-1. Assegure que se encontre na tela inicial;
-2. Assegurar haja apenas a entidade "Dojô do Jô" cadastrada;
-3. Clique em Buscar Entidade;
-4. Preencher o Nome com "Dojô do Jô";
-5. Verifique se a entidade "Dojô do Jô" foi encontrada.
-
-#### Cenário 2
-
-1. Assegure que se encontre na tela inicial;
-2. Assegurar haja apenas a entidade "Dojô do Jô" cadastrada;
-3. Clique em Buscar Entidade;
-4. Preencher o Nome com "Yakuza";
-5. Verificar se houve mensagem de "entidade não encontrada".
-
+## E8 
 ### Resultados dos testes
 #### Cenário 1
 ##### Execução
@@ -879,69 +951,7 @@ a execução destes.
 2. Teste **NÃO PASSA**
 
 ![e8_cen23](imgs/e8_cen2_result1.png)
-
-## E9 - Atualizar Entidade
-### Tabela de cenário
-
-| Nome      |                 |                       |
-|-----------|-----------------|-----------------------|
-| Cenário 1 | Fluxo Principal |                       |
-| Cenário 2 | Fluxo Principal | Fluxo Alternativo 6.a |
-| Cenário 3 | Fluxo Principal | Fluxo Alternativo 6.b |
-
-### Tabela de decisão
-
-| Condição                             | 1 | 2 | 3 |
-|--------------------------------------|---|---|---|
-| Novos dados válidos                  | S | N | S |
-| Dados obrigatórios preenchidos       | S | S | N |
-| **Ações**                            |   |   |   |
-| Confirmação de atualização           | S | N | N |
-| Dados inválidos, preencher novamente | N | S | N |
-| Dados obrigatórios não fornecidos    | N | N | S |
-	
-### Roteiro de teste
-
-#### Cenário 1
-
-1. Assegure que se encontre na tela inicial;
-2. Assegure que haja a entidade "Dojô do Jô" cadastrada com todos os dados obrigatórios preenchidos;
-3. Clicar em Editar Entidade;
-4. Preencher Nome com "Dojô do Jô";
-5. Pressionar botão "Buscar"
-6. Selecionar "Dojô do Jô";
-7. Modificar Número em Endereço para 99; 
-8. Adicionar Telefone 2: 11955891478;
-9. Clicar em atualizar;
-10. Verificar se a tela de confirmação de atualização foi exibida;
-11. Verificar se os dados foram atualizados.
-
-#### Cenário 2
-
-1. Assegure que se encontre na tela inicial;
-2. Assegure que haja a entidade "Dojô do Jô" cadastrada com todos os dados obrigatórios preenchidos;
-3. Clicar em Editar Entidade;
-4. Preencher Nome com "Dojô do Jô";
-5. Selecionar "Dojô do Jô";
-6. Alterar campos:
-   - CNPJ para: abcd;
-   - Número de Endereço para: abcd;
-7. Clicar em atualizar;
-8. Verificar se aviso de "dados inválidos" foi exibido;
-9. Verificar se os dados não foram atualizados.
-
-#### Cenário 3
-
-1. Assegure que se encontre na tela inicial;
-2. Assegure que haja a entidade "Dojô do Jô" cadastrada com todos os dados obrigatórios preenchidos;
-3. Clicar em Editar Entidade;
-4. Preencher Nome com "Dojô do Jô";
-5. Selecionar "Dojô do Jô";
-6. Excluir campos:
-   - CNPJ;
-7. Clicar em atualizar;
-8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
-9. Verificar se os dados não foram atualizados.
+## E9
 
 ### Resultados dos testes
 #### Cenário 1 
