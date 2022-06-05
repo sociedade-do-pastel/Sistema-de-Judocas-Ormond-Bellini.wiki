@@ -114,34 +114,7 @@ a execução destes.
 ### Resultados dos testes 
 #### Cenário 1 
 ##### Execução
-
-1. Iniciado teste na tela inicial;
-2. Assegurada a inexistência de alunos cadastrados;
-3. Assegurada a existência do professor "Pro Fessor";
-4. Assegurada a existência da Entidade "Dojô do Jô"
-4. Clicado em novo aluno;
-5. Digitados dados conforme descritos;
-6. Botão "Cadastrar" pressionado;
-
-![Dados-preenchidos](imgs/e1_cen1_exec.png "Dados obrigatórios e opcionais
-preenchidos")
-
-![Dados-preenchidos2](imgs/e1_cen1_exec1.png "Aba de faixas preenchida")
-
-![Dados-preenchidos3](imgs/e1_cen1_exec2.png "Aba de observações preenchida")
-
 ##### Resultados obtidos
-
-1. Mensagem **Aluno cadastrado com sucesso!** foi disposta;
-2. O sistema **não** informou o número de filiado do Aluno "Fulano da Silva"; 
-   - Aberta Issue #1
-3. A aba de cadastro de alunos **foi** fechada;
-4. O aluno **foi** de fato cadastrado no sistema (segunda Figura).
-
-![Resultado1](imgs/e1_cen1_result.png "Mensagem de cadastro")
-
-![Resultado2](imgs/e1_cen1_result2.png "Aluno cadastrado no db")
-
 ## E2 - Buscar Aluno
 ### Tabela de cenário
 
@@ -295,7 +268,7 @@ preenchidos")
    - **CEP**: 04325230
 7. Clicar na aba Faixas;
 8. Preencher com os seguintes dados:
-   - **Cor**: Preta 2º Don
+   - **Cor**: Preta 2º Dan
    - **Data de Entre...**: 26 de out de 2015
 9. Clicar em Adicionar, dentro da caixa de Faixas;
 10. Clicar na aba observações;
@@ -368,12 +341,29 @@ preenchidos")
 
 ### Resultados dos testes
 #### Cenário 1
+##### Execução
 1. Assegurada posição na tela inicial;
 2. Assegurada a inexistência de outros professores;
 3. Entidade "Dojô do Jô" está cadastrada;
-##### Execução
-1. 
+4. Dados foram preenchidos como solicitado;
+5. Pressionado botão "Cadastrar";
+6. Notada mensagem "Professor cadastrado com sucesso!";
+
+![e4_cen11](imgs/e4_cen1_exec1.png)
+![e4_cen12](imgs/e4_cen1_exec2.png)
+![e4_cen13](imgs/e4_cen1_exec3.png)
+![e4_cen14](imgs/e4_cen1_exec4.png)
+![e4_cen15](imgs/e4_cen1_exec5.png)
+![e4_cen16](imgs/e4_cen1_exec6.png)
+
 ##### Resultados obtidos
+1. Mensagem "Professor Cadastrado com Sucesso" foi exibida;
+2. Professor foi de fato cadastrado no sistema;
+3. Aba de cadastro foi fechada;
+4. O sistema **não** informou o número de filiado do professor;
+   - Issue #7
+
+![e4_cen17](imgs/e4_cen1_result1.png)
 
 ## E5 - Buscar Professor
 ### Tabela de cenário
