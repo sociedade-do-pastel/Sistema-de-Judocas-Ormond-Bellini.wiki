@@ -291,8 +291,8 @@ a execução destes.
 5. Clique em Novo Professor;
 6. Clicar em Sim na tela de confirmação;
 7. Digitar "Fulano da Silva" em nome;
-8. Verificar se aluno foi encontrado.
-
+8. Digitar "1" em Registro FPIJ;
+9. Verificar se aluno foi encontrado.
    
 #### Cenário 3
 
@@ -318,14 +318,14 @@ a execução destes.
    - **CEP**: 04325230
 7. Clicar na aba Faixas;
 8. Preencher com os seguintes dados:
-   - **Cor**: Preta 2º Don
+   - **Cor**: Preta 2º Dan
    - **Data de Entre...**: 26 de out de 2015
 9. Clicar em Adicionar, dentro da caixa de Faixas;
 10. Selecionar Entidade "Dojô do Jô";
 11. Clicar em Adicionar Entidade;
 12. Clicar em Cadastrar;
 13. Verificar:
-    - Mensagem "Dados invpalidos" foi exibida
+    - Mensagem "Dados inválidos" foi exibida
     - Professor não foi cadastrado no sistema
 
 #### Cenário 4
@@ -365,6 +365,67 @@ a execução destes.
 
 ![e4_cen17](imgs/e4_cen1_result1.png)
 
+#### Cenário 2
+##### Execução
+1. Assegurada posição na tela inicial;
+2. Assegurada a inexistência de outros professores;
+3. Entidade "Dojô do Jô" está cadastrada;
+4. Assegurada existência do aluno Fulano da Silva;
+5. Pressionado botão "Sim" na tela de confirmação;
+6. Dados foram preenchidos como solicitado;
+7. Pressionado botão "Buscar";
+
+![e4_cen21](imgs/e4_cen2_exec1.png)
+![e4_cen22](imgs/e4_cen2_exec2.png)
+![e4_cen23](imgs/e4_cen2_exec3.png)
+
+##### Resultados obtidos
+
+1. O sistema **não** encontrou o aluno Fulano da Silva
+2. Teste **NÃO PASSA** 
+   - Issue #8
+   
+#### Cenário 3
+##### Execução
+1. Assegurada posição na tela inicial;
+2. Assegurada a inexistência de outros professores;
+3. Entidade "Dojô do Jô" está cadastrada;
+4. Dados foram preenchidos como solicitado;
+5. Pressionado botão "Cadastrar";
+6. Notada mensagem "Professor cadastrado com sucesso!";
+
+![e4_cen31](imgs/e4_cen3_exec1.png)
+![e4_cen32](imgs/e4_cen3_exec2.png)
+![e4_cen33](imgs/e4_cen3_exec3.png)
+
+##### Resultados obtidos
+1. Dados inválidos foram inseridos;
+2. Professor **foi cadastrado**, teste **NÃO PASSA**
+   - Issue #9
+   
+![e4_cen34](imgs/e4_cen3_result1.png)
+
+#### Cenário 4
+##### Execução
+
+1. Assegurada posição na tela inicial;
+2. Assegurada a inexistência de outros professores;
+3. Entidade "Dojô do Jô" está cadastrada;
+4. Dados foram preenchidos como solicitado;
+5. Pressionado botão "Cadastrar";
+6. Notada mensagem "Professor cadastrado com sucesso!";
+
+![e4_cen41](imgs/e4_cen4_exec1.png)
+![e4_cen42](imgs/e4_cen4_exec2.png)
+
+##### Resultados obtidos
+
+1. Dados obrigatórios não foram preenchidos;
+2. Sistema realiza o cadastro;
+   - Issue #10
+   
+![e4_cen43](imgs/e4_cen4_result1.png)
+   
 ## E5 - Buscar Professor
 ### Tabela de cenário
 
@@ -390,7 +451,7 @@ a execução destes.
 2. Assegurar que haja apenas o professor "Pro Fessor" cadastrado;
 3. Clique em Buscar Professor;
 4. Preencher o Nome com "Pro Fessor";
-5. Verifique se o professor "Fulano da Silva" foi encontrado.
+5. Verifique se o professor "Pro Fessor" foi encontrado.
 
 #### Cenário 2
 
@@ -403,7 +464,30 @@ a execução destes.
 ### Resultados dos testes
 #### Cenário 1
 ##### Execução
+1. Assegurada posição na tela inicial;
+2. Assegurada existência do professor "Pro Fessor";
+3. Preenchido o campo Nome com "Pro Fessor";
+4. Notada a não mudança da tabela de resultados;
+
 ##### Resultados obtidos
+1. Professor encontrado;
+2. Teste **PASSA**
+
+#### Cenário 2
+##### Execução
+
+1. Assegurada posição na tela inicial;
+2. Assegurada existência do professor "Pro Fessor";
+3. Preenchido o campo Nome com "Cleiton";
+4. Não foi notada nenhuma mensagem de erro;
+
+##### Resultados
+
+1. Sistema falha silenciosamente;
+   - Issue #11
+
+![e5_cen51](imgs/e5_cen1_result1.png)
+
 ## E6 - Atualizar Professor
 ### Tabela de cenário
 
@@ -470,6 +554,62 @@ a execução destes.
 7. Clicar em atualizar;
 8. Verificar se aviso de "dados obrigatórios não fornecidos" foi exibido;
 9. Verificar se os dados não foram atualizados.
+   
+### Resultados dos testes
+#### Cenário 1
+##### Execução
+1. Assegurada posição na tela inicial;
+2. Assegurada existência do professor "Pro Fessor" com todos os dados
+   obrigatórios preenchidos;
+3. Pressionado botão "Editar Professor";
+4. Buscado professor "Pro Fessor";
+5. Editados dados conforme descritos;
+6. Clicado em "Atualizar"
+7. Notada mensagem de dados atualizados;
+
+##### Resultados obtidos
+1. O professor é editado com sucesso;
+2. Teste **PASSA**
+
+#### Cenário 2
+##### Execução
+
+1. Assegurada posição na tela inicial;
+2. Assegurada existência do professor "Pro Fessor" com todos os dados
+   obrigatórios preenchidos;
+3. Pressionado botão "Editar Professor";
+4. Buscado professor "Pro Fessor";
+5. Editados dados conforme descritos;
+6. Clicado em "Atualizar"
+7. Notada mensagem de dados atualizados;
+
+##### Resultados obtidos
+1. A mensagem de dados inválidos não foi exibida;
+   - Issue #15
+2. O sistema atualiza os dados do professor, mesmo estes sendo inválidos;
+   - Issue #14
+   
+![e6_cen21](imgs/e6_cen2_result1.png)
+
+#### Cenário 3
+##### Execução
+
+1. Assegurada posição na tela inicial;
+2. Assegurada existência do professor "Pro Fessor" com todos os dados
+   obrigatórios preenchidos;
+3. Pressionado botão "Editar Professor";
+4. Buscado professor "Pro Fessor";
+5. Apagados dados conforme descritos;
+6. Clicado em "Atualizar"
+7. Notada mensagem de dados atualizados;
+
+##### Resultados obtidos
+1. A mensagem de dados obrigatórios não preenchidos não foi exibida;
+   - Issue #16
+2. O sistema atualiza os dados do professor, mesmo este não contendo dados obrigatórios;
+   - Issue #17
+   
+![e6_cen31](imgs/e6_cen3_exec1.png)
 
 ## E7 - Adicionar Entidade
 ### Tabela de cenário
@@ -492,7 +632,6 @@ a execução destes.
 | Dados obrigatórios não fornecidos    | N | N | S |
 
 ### Roteiro de teste
-
 #### Cenário 1
 
 1. Assegure que se encontre na tela inicial;
