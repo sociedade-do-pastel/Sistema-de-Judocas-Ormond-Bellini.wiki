@@ -19,6 +19,8 @@ uso** a seguir:
 | **Risco**                     | Baixo                                                                |
 | **Pré-condições/Suposições**  | 1. O secretário está com o Sistema iniciado na tela principal;       |
 |                               | 2. A taxa de filiação já foi paga;                                   |
+|                               | 3. O Aluno possui um Professor registrado no Sistema;                |
+|                               | 4. O Professor registrado possui uma Entidade no Sistema;            |
 | **Trigger**                   | O Aluno ou Professor solicita ao secretário filiação de Aluno        |
 |                               | na Federação;                                                        |
 | **Fluxo de Eventos**          | 1. O Aluno ou Professor solicita filiação de um Aluno;               |
@@ -118,6 +120,7 @@ uso** a seguir:
 | **Pré-condições/Suposições**  | 1. O secretário está com o Sistema iniciado na tela principal;          |
 |                               | 2. O Professor foi autorizado pela Federação para ministrar aulas de    |
 |                               | judô.                                                                   |
+|                               | 3. O Professor ministra aulas sob uma Entidade cadastrada no sistema.   |
 | **Trigger**                   | O Professor solicita ao secretário sua filiação;                        |
 | **Fluxo de Eventos**          | 1. O Professor solicita seu cadastro;                                   |
 |                               | 2. O Secretário seleciona a opção “Cadastrar Professor” ou              |
